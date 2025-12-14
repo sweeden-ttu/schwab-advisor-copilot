@@ -1,0 +1,5 @@
+{
+  "name": "Schwab Advisor Copilot",
+  "description": "An AI-powered assistant for financial advisors to generate client insights, conduct market research with real-time data, and automate meeting preparations.",
+  "requestFramePermissions": []
+}
